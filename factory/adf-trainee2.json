@@ -1,0 +1,16 @@
+{
+	"name": "adf-trainee2",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "6ee08b79-aca6-409d-933c-adbcddd0d5f0",
+		"tenantId": "4b3dd6d3-2f99-4271-b85a-7254e0449ff5"
+	}
+}
